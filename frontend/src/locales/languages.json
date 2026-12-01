@@ -1,0 +1,163 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "native": "English",
+    "rtl": false,
+    "font": "Inter, 'Noto Sans', sans-serif"
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "native": "हिन्दी",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "kn",
+    "name": "Kannada",
+    "native": "ಕನ್ನಡ",
+    "rtl": false,
+    "font": "'Noto Sans Kannada', Inter, sans-serif"
+  },
+  {
+    "code": "ta",
+    "name": "Tamil",
+    "native": "தமிழ்",
+    "rtl": false,
+    "font": "'Noto Sans Tamil', Inter, sans-serif"
+  },
+  {
+    "code": "te",
+    "name": "Telugu",
+    "native": "తెలుగు",
+    "rtl": false,
+    "font": "'Noto Sans Telugu', Inter, sans-serif"
+  },
+  {
+    "code": "mr",
+    "name": "Marathi",
+    "native": "मराठी",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "bn",
+    "name": "Bengali",
+    "native": "বাংলা",
+    "rtl": false,
+    "font": "'Noto Sans Bengali', Inter, sans-serif"
+  },
+  {
+    "code": "gu",
+    "name": "Gujarati",
+    "native": "ગુજરાતી",
+    "rtl": false,
+    "font": "'Noto Sans Gujarati', Inter, sans-serif"
+  },
+  {
+    "code": "pa",
+    "name": "Punjabi",
+    "native": "ਪੰਜਾਬੀ",
+    "rtl": false,
+    "font": "'Noto Sans Gurmukhi', Inter, sans-serif"
+  },
+  {
+    "code": "ml",
+    "name": "Malayalam",
+    "native": "മലയാളം",
+    "rtl": false,
+    "font": "'Noto Sans Malayalam', Inter, sans-serif"
+  },
+  {
+    "code": "or",
+    "name": "Odia",
+    "native": "ଓଡ଼ିଆ",
+    "rtl": false,
+    "font": "'Noto Sans Oriya', Inter, sans-serif"
+  },
+  {
+    "code": "as",
+    "name": "Assamese",
+    "native": "অসমীয়া",
+    "rtl": false,
+    "font": "'Noto Sans Bengali', Inter, sans-serif"
+  },
+  {
+    "code": "ur",
+    "name": "Urdu",
+    "native": "اردو",
+    "rtl": true,
+    "font": "'Noto Nastaliq Urdu', 'Noto Sans', sans-serif"
+  },
+  {
+    "code": "ks",
+    "name": "Kashmiri",
+    "native": "कॉशुर / کٲشُر",
+    "rtl": true,
+    "font": "'Noto Nastaliq Urdu', 'Noto Sans', sans-serif"
+  },
+  {
+    "code": "sd",
+    "name": "Sindhi",
+    "native": "سنڌي",
+    "rtl": true,
+    "font": "'Noto Nastaliq Urdu', 'Noto Sans', sans-serif"
+  },
+  {
+    "code": "ne",
+    "name": "Nepali",
+    "native": "नेपाली",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "kok",
+    "name": "Konkani",
+    "native": "कोंकणी",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "mai",
+    "name": "Maithili",
+    "native": "मैथिली",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "mni",
+    "name": "Manipuri",
+    "native": "মৈতৈলোন্",
+    "rtl": false,
+    "font": "'Noto Sans Meetei Mayek', 'Noto Sans Bengali', sans-serif"
+  },
+  {
+    "code": "sa",
+    "name": "Sanskrit",
+    "native": "संस्कृतम्",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "sat",
+    "name": "Santali",
+    "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+    "rtl": false,
+    "font": "'Noto Sans Ol Chiki', Inter, sans-serif"
+  },
+  {
+    "code": "brx",
+    "name": "Bodo",
+    "native": "बड़ो",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  },
+  {
+    "code": "doi",
+    "name": "Dogri",
+    "native": "डोगरी",
+    "rtl": false,
+    "font": "'Noto Sans Devanagari', Inter, sans-serif"
+  }
+]
